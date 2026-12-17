@@ -1,0 +1,198 @@
+.why{
+    padding: 140px 90px;
+    position: relative;
+}
+
+.why-header{
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.why-tag{
+    color: #60A5FA;
+    letter-spacing: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.why-header h2{
+    font-size: 52px;
+    font-weight: 700;
+    color: white;
+    line-height: 1.2;
+}
+
+.why-header h2 span{
+    display: block;
+    color: #60A5FA;
+}
+
+.why-subtitle{
+    margin-top: 20px;
+    font-size: 18px;
+    color: #bdbdbd;
+    max-width: 650px;
+    margin-inline: auto;
+    line-height: 1.7;
+}
+
+.why-grid{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 30px;
+}
+
+.why-card{
+    position: relative;
+    overflow: hidden;
+
+    padding: 40px;
+
+    border-radius: 28px;
+
+    background: rgba(255,255,255,.05);
+
+    backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255,255,255,.08);
+
+    transition: .4s;
+}
+
+.why-icon{
+    width: 75px;
+    height: 75px;
+
+    border-radius: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 34px;
+
+    background: rgba(96,165,250,.15);
+
+    margin-bottom: 28px;
+
+    transition: .4s;
+}
+
+.why-card h4{
+    color: white;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.why-card p{
+    color: #bdbdbd;
+    line-height: 1.7;
+    font-size: 17px;
+}
+
+.why-card:hover{
+    transform: translateY(-12px);
+
+    border-color: #60A5FA;
+
+    box-shadow:
+    0 0 25px rgba(96,165,250,.25),
+    0 0 70px rgba(96,165,250,.12);
+}
+
+.why-card:hover .why-icon{
+    transform: rotate(10deg) scale(1.12);
+
+    box-shadow: 0 0 20px rgba(96,165,250,.35);
+}
+
+.why-card::before{
+    content: "";
+
+    position: absolute;
+
+    top: -140%;
+    left: -40%;
+
+    width: 45%;
+    height: 320%;
+
+    background: rgba(255,255,255,.18);
+
+    transform: rotate(25deg);
+
+    transition: .7s;
+}
+
+/* .why-card:hover::before{
+    left: 140%;
+} */
+
+
+/* ===========================
+   MOBILE RESPONSIVE
+=========================== */
+
+@media (max-width: 768px) {
+
+    .why {
+        padding: 90px 20px;
+    }
+
+    .why-header {
+        margin-bottom: 45px;
+    }
+
+    .why-tag {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .why-header h2 {
+        font-size: 36px;
+        line-height: 1.15;
+    }
+
+    .why-header h2 span {
+        margin-top: 5px;
+    }
+
+    .why-subtitle {
+        font-size: 16px;
+        line-height: 1.6;
+        padding: 0 10px;
+    }
+
+
+    /* CARDS */
+
+    .why-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .why-card {
+        width: 100%;
+        padding: 28px;
+        border-radius: 22px;
+    }
+
+    .why-icon {
+        width: 65px;
+        height: 65px;
+        font-size: 30px;
+        margin-bottom: 22px;
+    }
+
+    .why-card h4 {
+        font-size: 22px;
+        margin-bottom: 12px;
+    }
+
+    .why-card p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+}

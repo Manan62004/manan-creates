@@ -1,0 +1,111 @@
+.privacy-container {
+    background: #0d0d0d;
+    min-height: 100vh;
+    padding: 60px 20px;
+    color: #e0e0e0;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+.privacy-glass-card {
+    max-width: 900px;
+    margin: 0 auto;
+    background: rgba(25, 25, 25, 0.6);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: 50px 60px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.privacy-header {
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 30px;
+    margin-bottom: 40px;
+}
+
+.privacy-header h1 {
+    font-size: 36px;
+    color: #fff;
+    margin: 0 0 10px 0;
+    letter-spacing: 1px;
+}
+
+.privacy-header h1 span {
+    color: #0dcaf0; /* Manan Creates Theme Color */
+}
+
+.privacy-header p {
+    color: #888;
+    font-size: 14px;
+    margin: 0;
+}
+
+.privacy-content h2 {
+    color: #f39c12; /* Golden accent for main sections */
+    font-size: 24px;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    border-left: 4px solid #f39c12;
+    padding-left: 12px;
+}
+
+.privacy-content h3 {
+    color: #0dcaf0;
+    font-size: 20px;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.privacy-content h4 {
+    color: #fff;
+    font-size: 16px;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.privacy-content p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #bbb;
+    margin-bottom: 15px;
+}
+
+.privacy-content ul {
+    margin-bottom: 20px;
+    padding-left: 20px;
+}
+
+.privacy-content li {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #bbb;
+    margin-bottom: 8px;
+}
+
+.privacy-content strong {
+    color: #fff;
+    font-weight: 600;
+}
+
+.privacy-content a {
+    color: #0dcaf0;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.privacy-content a:hover {
+    color: #f39c12;
+    text-decoration: underline;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .privacy-glass-card {
+        padding: 30px 20px;
+    }
+    .privacy-header h1 {
+        font-size: 28px;
+    }
+}

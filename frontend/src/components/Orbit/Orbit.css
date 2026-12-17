@@ -1,0 +1,463 @@
+/* =========================
+   ORBIT CONTAINER — fluid + container-query based
+========================= */
+
+.orbit-container{
+    position: absolute;
+    right: clamp(10px, 3vw, 40px);
+    top: 50%;
+
+    width: clamp(300px, 34vw, 600px);
+    height: clamp(300px, 34vw, 600px);
+
+    transform: translateY(-50%);
+
+    /* isse iske andar ke saare bachche cqw units use kar sakte hain
+       is container ki actual width ke relative */
+    container-type: inline-size;
+    container-name: orbit;
+
+    z-index: 2;
+}
+
+.center-logo{
+    z-index: 2;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+
+    width: clamp(90px, 30cqw, 180px);
+    height: clamp(90px, 30cqw, 180px);
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(255,255,255,0.5);
+    backdrop-filter: blur(20px);
+
+    box-shadow: 0 0 40px rgba(77,124,254,.3);
+}
+
+.center-logo img{
+    width: clamp(60px, 20cqw, 120px);
+}
+
+.center-logo::before{
+    content: "";
+    position: absolute;
+    inset: -20px;
+    border-radius: 50%;
+    background: radial-gradient(circle,rgba(59,130,246,.25),transparent 70%);
+}
+
+/* =========================
+   ORBIT RINGS
+========================= */
+
+.orbit{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    border-radius: 50%;
+    transform: translate(-50%,-50%);
+    pointer-events: none;
+    border: 1px dashed rgba(255,255,255,.15);
+}
+
+.orbit-1{
+    width: clamp(140px, 46.67cqw, 280px);
+    height: clamp(140px, 46.67cqw, 280px);
+}
+.orbit-2{
+    width: clamp(210px, 70cqw, 420px);
+    height: clamp(210px, 70cqw, 420px);
+}
+.orbit-3{
+    width: clamp(280px, 93.33cqw, 560px);
+    height: clamp(280px, 93.33cqw, 560px);
+}
+
+/* =========================
+   ORBIT SYSTEM + ITEMS
+========================= */
+
+.orbit-system{
+    position: absolute;
+    inset: 0;
+}
+
+.orbit-item{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 0;
+    height: 0;
+
+    /* --radius ab JSX se cqw unit mein already aa raha hai */
+    transform:
+        rotate(var(--angle))
+        translateY(calc(var(--radius) * -1))
+        rotate(calc(var(--angle) * -1));
+}
+
+/* =========================
+   PLANET
+========================= */
+
+.planet{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+
+    width: clamp(52px, 18.33cqw, 110px);
+    height: clamp(52px, 18.33cqw, 110px);
+
+    border-radius: 50%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(255,255,255,.08);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,.1);
+
+    cursor: pointer;
+    padding: 4px;
+
+    transition: transform .35s, box-shadow .35s, background .35s;
+}
+
+.planet span{
+    font-size: clamp(16px, 5cqw, 30px);
+}
+
+.planet p{
+    font-size: clamp(9px, 2.1cqw, 13px);
+    line-height: 1.2;
+    text-align: center;
+    margin-top: 4px;
+}
+
+.planet:hover{
+    box-shadow:
+        0 0 18px var(--planet-color),
+        0 0 45px var(--planet-color),
+        0 0 90px var(--planet-color);
+    background: rgba(255,255,255,.14);
+    border: 1px solid var(--planet-color);
+    transform: translate(-50%, -50%) scale(1.18);
+}
+
+/* =========================
+   TOGGLE
+========================= */
+
+.orbit-toggle{
+    position: absolute;
+    left: 50%;
+    top: 65%;
+    transform: translateX(-50%);
+
+    display: flex;
+    gap: clamp(6px, 1.5cqw, 12px);
+
+    z-index: 100;
+    cursor: pointer;
+}
+
+.orbit-toggle button{
+    padding: clamp(6px, 1.8cqw, 10px) clamp(12px, 3cqw, 18px);
+    font-size: clamp(11px, 2.5cqw, 14px);
+    white-space: nowrap;
+
+    border: none;
+    border-radius: 999px;
+    background: rgba(255,255,255,.08);
+    color: white;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.orbit-toggle button.active{
+    background: white;
+    color: black;
+}
+
+/* =========================
+   BREAKPOINT: orbit ko hero ke normal flow mein le aao
+   taaki text ke saath overlap/cutoff bilkul na ho
+========================= */
+
+@media (max-width: 1100px){
+
+    .orbit-container{
+        position: relative;      /* absolute hata diya — ab overlap nahi ho sakta */
+        right: auto;
+        top: auto;
+        transform: none;
+
+        width: clamp(260px, 80vw, 420px);
+        height: clamp(260px, 80vw, 420px);
+
+        margin: 40px auto 0;   /* .hero already center-aligned hai is breakpoint pe */
+    }
+}
+
+@media (max-width: 480px){
+    .orbit-container{
+        width: clamp(220px, 76vw, 340px);
+        height: clamp(220px, 76vw, 340px);
+    }
+
+    
+}
+
+
+
+/* =========================
+   PLANET MODAL
+========================= */
+
+.planet-modal {
+    position: fixed;
+    inset: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(8px);
+
+    z-index: 99999;
+
+    padding: 20px;
+}
+
+
+.planet-modal-content {
+    position: relative;
+
+    width: 420px;
+    max-width: 100%;
+
+    padding: 45px 35px;
+
+    border-radius: 30px;
+
+    background: rgba(20, 20, 20, 0.92);
+
+    backdrop-filter: blur(25px);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    box-shadow:
+        0 0 40px rgba(59, 130, 246, 0.2),
+        0 20px 80px rgba(0, 0, 0, 0.6);
+
+    text-align: center;
+
+    animation: modalIn 0.35s ease;
+}
+
+
+@keyframes modalIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.92);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+}
+
+
+/* CLOSE BUTTON */
+
+.planet-modal-close {
+
+    position: absolute;
+
+    top: 15px;
+    right: 18px;
+
+    width: 38px;
+    height: 38px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    background: rgba(255, 255, 255, 0.08);
+
+    color: white;
+
+    font-size: 25px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.planet-modal-close:hover {
+
+    background: rgba(255, 255, 255, 0.18);
+
+    transform: rotate(90deg);
+
+}
+
+
+/* ICON */
+
+.planet-modal-icon {
+
+    width: 80px;
+    height: 80px;
+
+    margin: 0 auto 20px;
+
+    border-radius: 22px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    font-size: 38px;
+
+    background: rgba(96, 165, 250, 0.12);
+
+    box-shadow:
+        0 0 30px rgba(96, 165, 250, 0.15);
+}
+
+
+/* TITLE */
+
+.planet-modal-content h3 {
+
+    color: white;
+
+    font-size: 30px;
+
+    margin-bottom: 15px;
+}
+
+
+/* DESCRIPTION */
+
+.planet-modal-content p {
+
+    color: #bdbdbd;
+
+    font-size: 16px;
+
+    line-height: 1.7;
+
+    margin-bottom: 30px;
+}
+
+
+/* BUTTONS */
+
+.planet-modal-buttons {
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 12px;
+}
+
+
+.planet-modal-buttons a {
+
+    text-decoration: none;
+}
+
+
+/* LEARN BUTTON */
+
+.modal-learn {
+
+    color: black;
+
+    background: white;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+}
+
+
+/* TALK BUTTON */
+
+.modal-talk {
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    background: transparent;
+
+    color: white;
+}
+
+
+.modal-learn:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 25px rgba(255, 255, 255, 0.2);
+}
+
+
+.modal-talk:hover {
+
+    transform: translateY(-3px);
+
+    background: #60a5fa;
+
+    color: black;
+
+    border-color: #60a5fa;
+}
+
+@media (max-width: 480px) {
+
+    .planet-modal {
+        padding: 15px;
+    }
+
+    .planet-modal-content {
+        width: 100%;
+        padding: 40px 22px 30px;
+        border-radius: 25px;
+    }
+
+    .planet-modal-content h3 {
+        font-size: 25px;
+    }
+
+    .planet-modal-content p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .planet-modal-buttons {
+        flex-wrap: wrap;
+    }
+
+}

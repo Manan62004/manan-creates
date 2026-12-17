@@ -1,0 +1,1408 @@
+/* =================================
+   ABOUT PAGE
+================================= */
+
+.about-page {
+    min-height: 100vh;
+
+    padding: 150px 90px 100px;
+
+    background:
+        radial-gradient(
+            circle at 80% 10%,
+            rgba(59, 130, 246, 0.14),
+            transparent 32%
+        ),
+        radial-gradient(
+            circle at 10% 45%,
+            rgba(139, 92, 246, 0.07),
+            transparent 30%
+        ),
+        #050505;
+
+    color: white;
+
+    overflow: hidden;
+}
+
+
+/* =================================
+   COMMON
+================================= */
+
+.section-tag {
+    margin-bottom: 16px;
+
+    color: #60a5fa;
+
+    font-size: 12px;
+
+    letter-spacing: 3px;
+
+    font-weight: 600;
+}
+
+
+/* =================================
+   HERO
+================================= */
+
+.about-hero {
+    max-width: 900px;
+
+    margin: 0 auto 150px;
+
+    text-align: center;
+}
+
+
+.about-tag {
+    margin-bottom: 20px;
+
+    color: #60a5fa;
+
+    font-size: 13px;
+
+    letter-spacing: 4px;
+}
+
+
+.about-hero h1 {
+    margin: 0;
+
+    font-size: 68px;
+
+    line-height: 1.05;
+
+    font-weight: 800;
+}
+
+
+.about-hero h1 span {
+    display: block;
+
+    background: linear-gradient(
+        90deg,
+        #ffffff,
+        #60a5fa,
+        #a78bfa
+    );
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+}
+
+
+.about-subtitle {
+    max-width: 680px;
+
+    margin: 28px auto 0;
+
+    color: #a8a8a8;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+}
+
+
+/* =================================
+   INTRO
+================================= */
+
+.about-intro {
+    max-width: 900px;
+
+    margin: 0 auto 150px;
+
+    text-align: center;
+}
+
+
+.about-intro h2,
+.about-belief h2,
+.process-header h2,
+.about-cta h2 {
+    margin: 0 0 25px;
+
+    font-size: 48px;
+
+    line-height: 1.1;
+}
+
+
+.about-intro h2 span,
+.about-belief h2 span,
+.process-header h2 span,
+.about-cta h2 span {
+    display: block;
+
+    color: #60a5fa;
+}
+
+
+.about-intro > p:not(.section-tag) {
+    max-width: 750px;
+
+    margin: 0 auto 18px;
+
+    color: #a5a5a5;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+}
+
+
+/* =================================
+   PERSON
+================================= */
+
+.about-person {
+    max-width: 1150px;
+
+    margin: 0 auto 150px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 70px;
+
+    align-items: center;
+}
+
+
+/* =================================
+   PERSON IMAGE
+================================= */
+
+.about-person-image {
+    height: 500px;
+
+    border-radius: 30px;
+
+    background:
+        radial-gradient(
+            circle at 50% 30%,
+            rgba(96,165,250,.18),
+            transparent 45%
+        ),
+        rgba(255,255,255,.04);
+
+    border: 1px solid rgba(255,255,255,.1);
+
+    backdrop-filter: blur(20px);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    overflow: hidden;
+}
+
+
+.image-placeholder {
+    width: 180px;
+
+    height: 180px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    background: rgba(255,255,255,.07);
+
+    border: 1px solid rgba(255,255,255,.15);
+
+    color: #777;
+
+    font-size: 14px;
+}
+
+
+.about-person-content h2 {
+    margin: 0 0 25px;
+
+    font-size: 52px;
+}
+
+
+.about-person-content h2 span {
+    color: #60a5fa;
+}
+
+
+.about-person-content > p:not(.section-tag) {
+    margin-bottom: 20px;
+
+    color: #a5a5a5;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+}
+
+
+/*=================================
+Journey
+===============================*/
+/* =========================
+   MY JOURNEY
+========================= */
+
+.my-journey {
+    margin-top: 140px;
+    padding: 100px 0;
+    position: relative;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.journey-header {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 80px;
+}
+
+.journey-header .section-tag {
+    color: #60A5FA;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+}
+
+.journey-header h2 {
+    color: white;
+    font-size: 56px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.journey-header h2 span {
+    display: block;
+    color: #60A5FA;
+}
+
+
+/* =========================
+   TIMELINE
+========================= */
+
+.journey-timeline {
+    position: relative;
+
+    max-width: 950px;
+
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 30px;
+}
+
+
+/* Vertical line */
+
+.journey-timeline::before {
+    content: "";
+
+    position: absolute;
+
+    left: 38px;
+    top: 40px;
+    bottom: 40px;
+
+    width: 1px;
+
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        rgba(96,165,250,.5),
+        rgba(96,165,250,.15),
+        transparent
+    );
+}
+
+
+/* =========================
+   JOURNEY CARD
+========================= */
+
+.journey-item {
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns: 78px 1fr;
+
+    gap: 25px;
+
+    align-items: start;
+
+    padding: 35px;
+
+    border-radius: 24px;
+
+    background: rgba(255,255,255,.045);
+
+    border: 1px solid rgba(255,255,255,.08);
+
+    backdrop-filter: blur(20px);
+
+    transition:
+        transform .4s ease,
+        border-color .4s ease,
+        box-shadow .4s ease;
+}
+
+
+/* =========================
+   NUMBER
+========================= */
+
+.journey-number {
+    position: relative;
+
+    z-index: 2;
+
+    width: 76px;
+    height: 76px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    background: rgba(59,130,246,.12);
+
+    border: 1px solid rgba(96,165,250,.35);
+
+    color: #60A5FA;
+
+    font-size: 20px;
+    font-weight: 800;
+
+    box-shadow:
+        0 0 20px rgba(96,165,250,.12);
+}
+
+
+/* =========================
+   CONTENT
+========================= */
+
+.journey-item h3 {
+    color: white;
+
+    font-size: 27px;
+
+    margin-bottom: 14px;
+
+    line-height: 1.2;
+}
+
+.journey-item p {
+    color: #BDBDBD;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    max-width: 700px;
+}
+
+
+/* =========================
+   HOVER
+========================= */
+
+.journey-item:hover {
+    transform: translateX(10px);
+
+    border-color: rgba(96,165,250,.5);
+
+    box-shadow:
+        0 15px 35px rgba(96,165,250,.12),
+        0 0 50px rgba(96,165,250,.08);
+}
+
+.journey-item:hover .journey-number {
+    background: rgba(96,165,250,.2);
+
+    box-shadow:
+        0 0 25px rgba(96,165,250,.35);
+
+    transform: scale(1.08);
+}
+
+.journey-number {
+    transition:
+        transform .35s ease,
+        background .35s ease,
+        box-shadow .35s ease;
+}
+
+
+/* =========================
+   ENDING
+========================= */
+
+.journey-ending {
+    margin: 70px auto 0;
+
+    text-align: center;
+
+    max-width: 700px;
+
+    padding: 30px;
+
+    border-top: 1px solid rgba(255,255,255,.08);
+}
+
+.journey-ending p {
+    color: #BDBDBD;
+
+    font-size: 20px;
+
+    line-height: 1.7;
+}
+
+.journey-ending span {
+    color: #60A5FA;
+
+    margin-left: 7px;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+    .my-journey {
+        padding: 80px 30px;
+    }
+
+    .journey-header h2 {
+        font-size: 46px;
+    }
+
+    .journey-timeline {
+        max-width: 100%;
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .my-journey {
+        margin-top: 80px;
+        padding: 70px 18px;
+    }
+
+    .journey-header {
+        margin-bottom: 50px;
+    }
+
+    .journey-header h2 {
+        font-size: clamp(36px, 10vw, 48px);
+    }
+
+    .journey-header .section-tag {
+        font-size: 12px;
+        letter-spacing: 3px;
+    }
+
+
+    /* Timeline */
+
+    .journey-timeline::before {
+        left: 29px;
+        top: 30px;
+        bottom: 30px;
+    }
+
+
+    /* Cards */
+
+    .journey-item {
+        grid-template-columns: 58px 1fr;
+
+        gap: 18px;
+
+        padding: 25px 20px;
+
+        border-radius: 20px;
+    }
+
+
+    /* Number */
+
+    .journey-number {
+        width: 58px;
+        height: 58px;
+
+        font-size: 16px;
+    }
+
+
+    /* Content */
+
+    .journey-item h3 {
+        font-size: 21px;
+
+        margin-bottom: 10px;
+    }
+
+    .journey-item p {
+        font-size: 15px;
+
+        line-height: 1.7;
+    }
+
+
+    /* Disable sideways movement on mobile */
+
+    .journey-item:hover {
+        transform: translateY(-5px);
+    }
+
+
+    /* Ending */
+
+    .journey-ending {
+        margin-top: 50px;
+
+        padding: 25px 10px;
+    }
+
+    .journey-ending p {
+        font-size: 17px;
+    }
+
+}
+
+
+/* =========================
+   SKILLS
+========================= */
+
+.skills {
+    margin-top: 140px;
+    padding: 100px 0;
+    position: relative;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.skills-header {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 70px;
+}
+
+.skills-header .section-tag {
+    color: #60A5FA;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+}
+
+.skills-header h2 {
+    color: white;
+    font-size: 56px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.skills-header h2 span {
+    display: block;
+    color: #60A5FA;
+}
+
+.skills-subtitle {
+    margin-top: 22px;
+
+    color: #BDBDBD;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    max-width: 650px;
+
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* =========================
+   SKILLS GRID
+========================= */
+
+.skills-grid {
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 30px;
+}
+
+
+/* =========================
+   SKILL CATEGORY
+========================= */
+
+.skill-category {
+
+    position: relative;
+
+    padding: 35px;
+
+    border-radius: 28px;
+
+    background: rgba(255,255,255,.05);
+
+    border: 1px solid rgba(255,255,255,.08);
+
+    backdrop-filter: blur(20px);
+
+    overflow: hidden;
+
+    transition:
+        transform .4s ease,
+        border-color .4s ease,
+        box-shadow .4s ease;
+}
+
+
+/* Third card full width */
+
+.skill-category:last-child {
+    grid-column: 1 / -1;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.skill-category-header {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    margin-bottom: 28px;
+}
+
+.skill-category-icon {
+
+    width: 65px;
+    height: 65px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 18px;
+
+    font-size: 30px;
+
+    background: rgba(96,165,250,.14);
+
+    border: 1px solid rgba(96,165,250,.15);
+
+    transition:
+        transform .4s ease,
+        box-shadow .4s ease,
+        background .4s ease;
+}
+
+.skill-category h3 {
+
+    color: white;
+
+    font-size: 25px;
+
+    font-weight: 700;
+
+    margin: 0;
+}
+
+
+/* =========================
+   SKILL LIST
+========================= */
+
+.skill-list {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+}
+
+.skill-list span {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 10px 17px;
+
+    border-radius: 999px;
+
+    color: #D1D5DB;
+
+    font-size: 15px;
+
+    background: rgba(255,255,255,.06);
+
+    border: 1px solid rgba(255,255,255,.1);
+
+    transition:
+        transform .3s ease,
+        background .3s ease,
+        color .3s ease,
+        border-color .3s ease;
+}
+
+
+/* =========================
+   CARD HOVER
+========================= */
+
+.skill-category:hover {
+
+    transform: translateY(-10px);
+
+    border-color: rgba(96,165,250,.5);
+
+    box-shadow:
+        0 15px 35px rgba(96,165,250,.12),
+        0 0 55px rgba(96,165,250,.1);
+}
+
+.skill-category:hover .skill-category-icon {
+
+    transform: rotate(8deg) scale(1.1);
+
+    background: rgba(96,165,250,.22);
+
+    box-shadow:
+        0 0 25px rgba(96,165,250,.3);
+}
+
+
+/* =========================
+   SKILL HOVER
+========================= */
+
+.skill-list span:hover {
+
+    transform: translateY(-3px);
+
+    color: white;
+
+    background: rgba(96,165,250,.15);
+
+    border-color: rgba(96,165,250,.5);
+
+    box-shadow:
+        0 0 15px rgba(96,165,250,.15);
+}
+
+
+/* =========================
+   GLASS REFLECTION
+========================= */
+
+.skill-category::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: -130%;
+
+    left: -40%;
+
+    width: 40%;
+
+    height: 320%;
+
+    background: rgba(255,255,255,.12);
+
+    transform: rotate(25deg);
+
+    transition: .8s;
+
+    pointer-events: none;
+}
+
+
+/* Agar reflection chahiye to uncomment */
+
+/*
+.skill-category:hover::before {
+    left: 140%;
+}
+*/
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+    .skills {
+        padding: 80px 30px;
+    }
+
+    .skills-header h2 {
+        font-size: 46px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skill-category:last-child {
+        grid-column: auto;
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .skills {
+
+        margin-top: 80px;
+
+        padding: 70px 18px;
+    }
+
+    .skills-header {
+
+        margin-bottom: 45px;
+    }
+
+    .skills-header h2 {
+
+        font-size: clamp(36px, 10vw, 48px);
+    }
+
+    .skills-header .section-tag {
+
+        font-size: 12px;
+
+        letter-spacing: 3px;
+    }
+
+    .skills-subtitle {
+
+        font-size: 16px;
+
+        line-height: 1.7;
+    }
+
+
+    /* Cards */
+
+    .skills-grid {
+
+        gap: 20px;
+    }
+
+    .skill-category {
+
+        padding: 25px 20px;
+
+        border-radius: 22px;
+    }
+
+
+    /* Category heading */
+
+    .skill-category-header {
+
+        gap: 14px;
+
+        margin-bottom: 22px;
+    }
+
+    .skill-category-icon {
+
+        width: 55px;
+        height: 55px;
+
+        font-size: 25px;
+
+        border-radius: 15px;
+    }
+
+    .skill-category h3 {
+
+        font-size: 21px;
+    }
+
+
+    /* Skill pills */
+
+    .skill-list {
+
+        gap: 9px;
+    }
+
+    .skill-list span {
+
+        padding: 8px 13px;
+
+        font-size: 14px;
+    }
+
+
+    /* Don't move cards sideways */
+
+    .skill-category:hover {
+
+        transform: translateY(-5px);
+    }
+}
+
+/* =================================
+   BELIEF
+================================= */
+
+.about-belief {
+    max-width: 850px;
+
+    margin: 0 auto 150px;
+
+    text-align: center;
+
+    padding: 70px 40px;
+
+    border-radius: 30px;
+
+    background: rgba(255,255,255,.035);
+
+    border: 1px solid rgba(255,255,255,.08);
+
+    backdrop-filter: blur(20px);
+
+    box-shadow:
+        0 20px 60px rgba(0,0,0,.25);
+}
+
+
+.about-belief > p:last-child {
+    max-width: 650px;
+
+    margin: 0 auto;
+
+    color: #aaa;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+}
+
+
+/* =================================
+   WHAT I DO
+================================= */
+
+.about-services {
+    max-width: 1150px;
+
+    margin: 0 auto 150px;
+}
+
+
+.about-services > .section-tag {
+    text-align: center;
+
+    margin-bottom: 40px;
+}
+
+
+.about-services-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+
+.about-service {
+    padding: 30px 24px;
+
+    min-height: 220px;
+
+    border-radius: 22px;
+
+    background: rgba(255,255,255,.04);
+
+    border: 1px solid rgba(255,255,255,.09);
+
+    backdrop-filter: blur(18px);
+
+    transition:
+        transform .35s ease,
+        border-color .35s ease,
+        box-shadow .35s ease;
+}
+
+
+.about-service:hover {
+    transform: translateY(-8px);
+
+    border-color: rgba(96,165,250,.4);
+
+    box-shadow:
+        0 15px 40px rgba(0,0,0,.3),
+        0 0 30px rgba(59,130,246,.08);
+}
+
+
+.about-service > span {
+    display: block;
+
+    margin-bottom: 22px;
+
+    font-size: 32px;
+}
+
+
+.about-service h3 {
+    margin: 0 0 12px;
+
+    font-size: 20px;
+}
+
+
+.about-service p {
+    margin: 0;
+
+    color: #999;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+/* =================================
+   PROCESS
+================================= */
+
+.about-process {
+    max-width: 1150px;
+
+    margin: 0 auto 150px;
+}
+
+
+.process-header {
+    text-align: center;
+
+    margin-bottom: 60px;
+}
+
+
+.process-grid {
+    display: grid;
+
+    grid-template-columns: repeat(5, 1fr);
+
+    gap: 18px;
+}
+
+
+.process-grid > div {
+    position: relative;
+
+    padding: 28px 22px;
+
+    min-height: 210px;
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,.035);
+
+    border: 1px solid rgba(255,255,255,.08);
+
+    transition: .35s ease;
+}
+
+
+.process-grid > div:hover {
+    transform: translateY(-7px);
+
+    border-color: rgba(96,165,250,.35);
+
+    background: rgba(255,255,255,.055);
+}
+
+
+.process-grid > div > span {
+    display: block;
+
+    margin-bottom: 25px;
+
+    color: #60a5fa;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+
+.process-grid h3 {
+    margin: 0 0 12px;
+
+    font-size: 20px;
+}
+
+
+.process-grid p {
+    margin: 0;
+
+    color: #999;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+/* =================================
+   CTA
+================================= */
+
+.about-cta {
+    max-width: 900px;
+
+    margin: 0 auto;
+
+    padding: 80px 40px;
+
+    text-align: center;
+
+    border-radius: 32px;
+
+    background:
+        radial-gradient(
+            circle at 50% 0%,
+            rgba(59,130,246,.16),
+            transparent 55%
+        ),
+        rgba(255,255,255,.035);
+
+    border: 1px solid rgba(255,255,255,.1);
+
+    backdrop-filter: blur(20px);
+
+    box-shadow:
+        0 25px 70px rgba(0,0,0,.3);
+}
+
+
+.about-cta > p:not(.section-tag) {
+    max-width: 620px;
+
+    margin: 0 auto 30px;
+
+    color: #999;
+
+    line-height: 1.7;
+}
+
+
+.about-cta button {
+    padding: 14px 28px;
+
+    border: none;
+
+    border-radius: 999px;
+
+    background: white;
+
+    color: black;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+
+.about-cta button:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 10px 30px rgba(255,255,255,.15);
+}
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 1000px) {
+
+    .about-page {
+        padding: 130px 40px 80px;
+    }
+
+
+    .about-hero h1 {
+        font-size: 54px;
+    }
+
+
+    .about-person {
+        grid-template-columns: 1fr;
+
+        gap: 45px;
+    }
+
+
+    .about-person-image {
+        height: 420px;
+    }
+
+
+    .about-services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .about-page {
+        padding: 120px 18px 60px;
+    }
+
+
+    .about-hero {
+        margin-bottom: 100px;
+    }
+
+
+    .about-hero h1 {
+        font-size: 39px;
+    }
+
+
+    .about-subtitle {
+        font-size: 16px;
+    }
+
+
+    .about-intro,
+    .about-person,
+    .about-belief,
+    .about-services,
+    .about-process {
+        margin-bottom: 100px;
+    }
+
+
+    .about-intro h2,
+    .about-belief h2,
+    .process-header h2,
+    .about-cta h2 {
+        font-size: 34px;
+    }
+
+
+    .about-person-content h2 {
+        font-size: 38px;
+    }
+
+
+    .about-person-image {
+        height: 350px;
+    }
+
+
+    .about-services-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .about-belief {
+        padding: 50px 25px;
+    }
+
+
+    .about-cta {
+        padding: 55px 22px;
+    }
+
+}

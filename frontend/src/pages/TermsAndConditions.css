@@ -1,0 +1,283 @@
+/* ===========================
+   TERMS PAGE
+=========================== */
+
+.terms-page {
+    min-height: 100vh;
+
+    padding: 180px 90px 120px;
+
+    position: relative;
+
+    color: white;
+}
+
+
+/* ===========================
+   HEADER
+=========================== */
+
+.terms-header {
+    max-width: 850px;
+
+    margin: 0 auto 80px;
+
+    text-align: center;
+}
+
+.terms-tag {
+    color: #60A5FA;
+
+    font-size: 14px;
+
+    letter-spacing: 4px;
+
+    font-weight: 700;
+
+    margin-bottom: 20px;
+}
+
+.terms-header h1 {
+    font-size: 58px;
+
+    font-weight: 800;
+
+    line-height: 1.1;
+
+    margin-bottom: 25px;
+}
+
+.terms-header h1 span {
+    display: block;
+
+    color: #60A5FA;
+}
+
+.terms-header > p {
+    max-width: 720px;
+
+    margin: 0 auto;
+
+    color: #bdbdbd;
+
+    font-size: 18px;
+
+    line-height: 1.8;
+}
+
+.terms-header small {
+    display: block;
+
+    margin-top: 25px;
+
+    color: #777;
+
+    font-size: 14px;
+}
+
+
+/* ===========================
+   CONTENT
+=========================== */
+
+.terms-content {
+    max-width: 950px;
+
+    margin: auto;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 22px;
+}
+
+
+/* ===========================
+   TERMS SECTION
+=========================== */
+
+.terms-section {
+    position: relative;
+
+    overflow: hidden;
+
+    padding: 35px 40px;
+
+    border-radius: 24px;
+
+    background: rgba(255,255,255,.05);
+
+    border: 1px solid rgba(255,255,255,.08);
+
+    backdrop-filter: blur(18px);
+
+    -webkit-backdrop-filter: blur(18px);
+
+    transition:
+        transform .35s ease,
+        border-color .35s ease,
+        box-shadow .35s ease;
+}
+
+
+/* ===========================
+   GLASS REFLECTION
+=========================== */
+
+.terms-section::before {
+    content: "";
+
+    position: absolute;
+
+    top: -120%;
+
+    left: -40%;
+
+    width: 35%;
+
+    height: 300%;
+
+    background: rgba(255,255,255,.08);
+
+    transform: rotate(25deg);
+
+    transition: .7s;
+
+    pointer-events: none;
+}
+
+
+/* ===========================
+   HEADINGS
+=========================== */
+
+.terms-section h2 {
+    position: relative;
+
+    color: white;
+
+    font-size: 25px;
+
+    font-weight: 700;
+
+    margin-bottom: 15px;
+}
+
+
+/* ===========================
+   TEXT
+=========================== */
+
+.terms-section p {
+    position: relative;
+
+    color: #bdbdbd;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    margin: 0 0 12px;
+}
+
+.terms-section p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ===========================
+   HOVER
+=========================== */
+
+.terms-section:hover {
+    transform: translateY(-5px);
+
+    border-color: rgba(96,165,250,.45);
+
+    box-shadow:
+        0 10px 35px rgba(96,165,250,.12),
+        0 0 40px rgba(96,165,250,.08);
+}
+
+.terms-section:hover::before {
+    left: 140%;
+}
+
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media (max-width: 768px) {
+
+    .terms-page {
+        padding: 140px 18px 80px;
+    }
+
+
+    .terms-header {
+        margin-bottom: 50px;
+    }
+
+
+    .terms-tag {
+        font-size: 12px;
+
+        letter-spacing: 3px;
+
+        margin-bottom: 15px;
+    }
+
+
+    .terms-header h1 {
+        font-size: clamp(38px, 10vw, 52px);
+
+        line-height: 1.05;
+
+        margin-bottom: 20px;
+    }
+
+
+    .terms-header > p {
+        font-size: 16px;
+
+        line-height: 1.7;
+    }
+
+
+    .terms-header small {
+        margin-top: 20px;
+
+        font-size: 13px;
+    }
+
+
+    .terms-content {
+        gap: 16px;
+    }
+
+
+    .terms-section {
+        padding: 28px 22px;
+
+        border-radius: 20px;
+    }
+
+
+    .terms-section h2 {
+        font-size: 21px;
+
+        line-height: 1.3;
+
+        margin-bottom: 12px;
+    }
+
+
+    .terms-section p {
+        font-size: 15px;
+
+        line-height: 1.7;
+    }
+
+}

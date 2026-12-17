@@ -1,0 +1,148 @@
+.glass-container {
+  min-height: 100vh;
+  margin-top: 10%;
+  /* Dark premium background with subtle gradient */
+  background: linear-gradient(135deg, #0f1016 0%, #1a1c29 100%);
+  padding: 40px 20px;
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.glass-header {
+  max-width: 900px;
+  margin: 0 auto 30px auto;
+}
+
+.glass-header h2 {
+  font-size: 2.2rem;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+.glass-header h2 span {
+  font-weight: 700;
+  color: #0dcaf0;
+}
+
+.dashboard-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* THE GLASSMORPHISM EFFECT */
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  transition: transform 0.3s ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-5px);
+  border: 1px solid rgba(13, 202, 240, 0.3);
+}
+
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 15px;
+}
+
+.project-title {
+  font-size: 1.4rem;
+  margin: 0 0 5px 0;
+  color: #fff;
+}
+
+.project-desc {
+  color: #aaa;
+  font-size: 0.95rem;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.status-badge {
+  background: rgba(243, 156, 18, 0.15);
+  color: #f39c12;
+  padding: 6px 12px;
+  border-radius: 30px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: 1px solid rgba(243, 156, 18, 0.3);
+}
+
+.status-badge.in-progress { background: rgba(13, 202, 240, 0.15); color: #0dcaf0; border-color: rgba(13, 202, 240, 0.3); }
+.status-badge.completed { background: rgba(40, 167, 69, 0.15); color: #28a745; border-color: rgba(40, 167, 69, 0.3); }
+
+.payment-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.pay-amounts p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #bbb;
+}
+
+.pay-amounts strong {
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+.pay-btn {
+  background: linear-gradient(135deg, #0dcaf0 0%, #0093e9 100%);
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(13, 202, 240, 0.3);
+  transition: opacity 0.2s;
+}
+
+/* Progress Bar Styles */
+.progress-container {
+  width: 100%;
+  height: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 15px 0;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.5);
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #0dcaf0, #0093e9);
+  border-radius: 20px;
+  transition: width 1s ease-in-out;
+  box-shadow: 0 0 10px rgba(13, 202, 240, 0.5);
+}
+
+.sample-box {
+  background: rgba(40, 167, 69, 0.1);
+  border: 1px solid rgba(40, 167, 69, 0.3);
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+.pay-btn:hover { opacity: 0.9; }

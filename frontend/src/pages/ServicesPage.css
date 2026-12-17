@@ -1,0 +1,1270 @@
+/* =================================
+   SERVICES PAGE
+================================= */
+
+.services-page {
+    position: relative;
+
+    min-height: 100vh;
+
+    padding: 150px 90px 100px;
+
+    color: white;
+
+    background: #050505;
+
+    overflow: hidden;
+
+    isolation: isolate;
+
+    transition: background 0.7s ease;
+}
+
+
+/* =================================
+   WEB / VIDEO BACKGROUND
+================================= */
+
+.services-page.web-mode {
+    background:
+        radial-gradient(
+            circle at 80% 10%,
+            rgba(59, 130, 246, 0.16),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 10% 70%,
+            rgba(37, 99, 235, 0.07),
+            transparent 30%
+        ),
+        #050505;
+}
+
+
+.services-page.video-mode {
+    background:
+        radial-gradient(
+            circle at 80% 10%,
+            rgba(168, 85, 247, 0.18),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 15% 70%,
+            rgba(239, 68, 68, 0.10),
+            transparent 30%
+        ),
+        #050505;
+}
+
+
+/* =================================
+   HEADER
+================================= */
+
+.services-page-header {
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+
+.services-page-tag {
+    margin-bottom: 18px;
+
+    font-size: 13px;
+
+    letter-spacing: 4px;
+
+    color: #60a5fa;
+}
+
+
+.services-page-header h1 {
+    margin: 0;
+
+    font-size: 64px;
+
+    line-height: 1.05;
+
+    font-weight: 800;
+}
+
+
+.services-page-header h1 span {
+    display: block;
+
+    background: linear-gradient(
+        90deg,
+        #ffffff,
+        #60a5fa
+    );
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+}
+
+
+.services-page.video-mode .services-page-tag {
+    color: #c084fc;
+}
+
+
+.services-page.video-mode .services-page-header h1 span {
+    background: linear-gradient(
+        90deg,
+        #ffffff,
+        #c084fc,
+        #f87171
+    );
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+}
+
+
+.services-page-subtitle {
+    max-width: 650px;
+
+    margin: 25px auto 0;
+
+    color: #a8a8a8;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+}
+
+
+/* =================================
+   MODE SWITCH
+================================= */
+
+.services-mode {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 12px;
+
+    width: fit-content;
+
+    margin: 55px auto 85px;
+
+    padding: 7px;
+
+    border-radius: 999px;
+
+    background: rgba(255,255,255,0.05);
+
+    border: 1px solid rgba(255,255,255,0.1);
+
+    backdrop-filter: blur(20px);
+}
+
+
+.services-mode button {
+    padding: 13px 25px;
+
+    border: none;
+
+    border-radius: 999px;
+
+    background: transparent;
+
+    color: #999;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+
+.services-mode button:hover {
+    color: white;
+
+    background: rgba(255,255,255,0.08);
+
+    transform: translateY(-2px);
+}
+
+
+.services-page.web-mode
+.services-mode button.active {
+    background: #ffffff;
+
+    color: #000;
+
+    box-shadow:
+        0 0 25px rgba(59,130,246,0.35);
+}
+
+
+.services-page.video-mode
+.services-mode button.active {
+    background: #c084fc;
+
+    color: white;
+
+    box-shadow:
+        0 0 25px rgba(192,132,252,0.45);
+}
+
+
+/* =================================
+   SERVICES HEADER
+================================= */
+
+.services-work-header {
+    max-width: 1200px;
+
+    margin: 0 auto 35px;
+}
+
+
+.services-work-header p {
+    margin-bottom: 8px;
+
+    font-size: 12px;
+
+    letter-spacing: 3px;
+
+    color: #60a5fa;
+}
+
+
+.services-page.video-mode
+.services-work-header p {
+    color: #c084fc;
+}
+
+
+.services-work-header h2 {
+    margin: 0;
+
+    font-size: 38px;
+
+    font-weight: 700;
+}
+
+
+/* =================================
+   SERVICES GRID
+================================= */
+
+.services-page-grid {
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+/* =================================
+   SERVICE CARD
+================================= */
+
+.services-page-card {
+    position: relative;
+
+    padding: 32px;
+
+    min-height: 260px;
+
+    border-radius: 24px;
+
+    background: rgba(255,255,255,0.045);
+
+    border: 1px solid rgba(255,255,255,0.10);
+
+    backdrop-filter: blur(18px);
+
+    overflow: hidden;
+
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+
+.services-page-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: -100px;
+    right: -100px;
+
+    width: 220px;
+    height: 220px;
+
+    border-radius: 50%;
+
+    background: rgba(59,130,246,0.12);
+
+    filter: blur(50px);
+
+    opacity: 0;
+
+    transition: opacity 0.4s ease;
+}
+
+
+.services-page.video-mode
+.services-page-card::before {
+    background: rgba(192,132,252,0.14);
+}
+
+
+.services-page-card:hover {
+    transform: translateY(-8px);
+
+    border-color: rgba(96,165,250,0.45);
+
+    box-shadow:
+        0 20px 50px rgba(0,0,0,0.35),
+        0 0 35px rgba(59,130,246,0.08);
+}
+
+
+.services-page.video-mode
+.services-page-card:hover {
+    border-color: rgba(192,132,252,0.45);
+
+    box-shadow:
+        0 20px 50px rgba(0,0,0,0.35),
+        0 0 35px rgba(168,85,247,0.10);
+}
+
+
+.services-page-card:hover::before {
+    opacity: 1;
+}
+
+
+/* =================================
+   SERVICE ICON
+================================= */
+
+.services-page-icon {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 58px;
+
+    height: 58px;
+
+    margin-bottom: 25px;
+
+    border-radius: 16px;
+
+    background: rgba(255,255,255,0.07);
+
+    border: 1px solid rgba(255,255,255,0.10);
+
+    font-size: 28px;
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+
+.services-page-card:hover
+.services-page-icon {
+    transform: scale(1.1) rotate(-5deg);
+
+    box-shadow:
+        0 0 25px rgba(59,130,246,0.25);
+}
+
+
+.services-page.video-mode
+.services-page-card:hover
+.services-page-icon {
+    box-shadow:
+        0 0 25px rgba(192,132,252,0.25);
+}
+
+
+/* =================================
+   SERVICE CONTENT
+================================= */
+
+.services-page-card h3 {
+    position: relative;
+
+    margin: 0 0 12px;
+
+    font-size: 22px;
+}
+
+
+.services-page-card > p {
+    position: relative;
+
+    margin: 0 0 25px;
+
+    color: #a8a8a8;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+/* =================================
+   SERVICE BUTTON
+================================= */
+
+.services-page-card button {
+    position: relative;
+
+    padding: 10px 18px;
+
+    border-radius: 999px;
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+    background: rgba(255,255,255,0.06);
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+
+.services-page-card button:hover {
+    transform: translateX(5px);
+
+    background: white;
+
+    color: black;
+
+    border-color: white;
+}
+
+
+/* =================================
+   PRICING SECTION
+================================= */
+
+.pricing-section {
+    max-width: 1200px;
+
+    margin: 150px auto 0;
+}
+
+
+.pricing-header {
+    max-width: 700px;
+
+    margin: 0 auto 55px;
+
+    text-align: center;
+}
+
+
+.pricing-header > p:first-child {
+    margin-bottom: 15px;
+
+    font-size: 12px;
+
+    letter-spacing: 3px;
+
+    color: #60a5fa;
+}
+
+
+.services-page.video-mode
+.pricing-header > p:first-child {
+    color: #c084fc;
+}
+
+
+.pricing-header h2 {
+    margin: 0;
+
+    font-size: 46px;
+
+    line-height: 1.1;
+}
+
+
+.pricing-header h2 span {
+    display: block;
+
+    color: #60a5fa;
+}
+
+
+.services-page.video-mode
+.pricing-header h2 span {
+    color: #c084fc;
+}
+
+
+.pricing-header > p:last-child {
+    margin: 20px auto 0;
+
+    max-width: 600px;
+
+    color: #999;
+
+    line-height: 1.6;
+}
+
+
+/* =================================
+   PRICING GRID
+================================= */
+
+.pricing-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+/* =================================
+   PRICING CARD
+================================= */
+
+.pricing-card {
+    position: relative;
+
+    padding: 35px 30px;
+
+    border-radius: 25px;
+
+    background: rgba(255,255,255,0.045);
+
+    border: 1px solid rgba(255,255,255,0.10);
+
+    backdrop-filter: blur(18px);
+
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+
+.pricing-card:hover {
+    transform: translateY(-8px);
+
+    border-color: rgba(96,165,250,0.4);
+
+    box-shadow:
+        0 20px 50px rgba(0,0,0,0.35);
+}
+
+
+.services-page.video-mode
+.pricing-card:hover {
+    border-color: rgba(192,132,252,0.4);
+}
+
+
+/* =================================
+   POPULAR CARD
+================================= */
+
+.pricing-card.popular {
+    border-color: rgba(96,165,250,0.45);
+
+    box-shadow:
+        0 0 35px rgba(59,130,246,0.08);
+}
+
+
+.services-page.video-mode
+.pricing-card.popular {
+    border-color: rgba(192,132,252,0.45);
+
+    box-shadow:
+        0 0 35px rgba(168,85,247,0.10);
+}
+
+
+.popular-badge {
+    position: absolute;
+
+    top: 18px;
+    right: 18px;
+
+    padding: 6px 10px;
+
+    border-radius: 999px;
+
+    background: #60a5fa;
+
+    color: #000;
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+}
+
+
+.services-page.video-mode
+.popular-badge {
+    background: #c084fc;
+
+    color: white;
+}
+
+
+/* =================================
+   PRICING CONTENT
+================================= */
+
+.pricing-card h3 {
+    margin: 0 0 20px;
+
+    font-size: 24px;
+}
+
+
+.pricing-price {
+    margin-bottom: 15px;
+
+    font-size: 32px;
+
+    font-weight: 800;
+}
+
+
+.pricing-desc {
+    min-height: 50px;
+
+    margin-bottom: 25px;
+
+    color: #999;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+}
+
+
+/* =================================
+   FEATURES
+================================= */
+
+.pricing-card ul {
+    margin: 0 0 30px;
+
+    padding: 0;
+
+    list-style: none;
+}
+
+
+.pricing-card li {
+    padding: 9px 0;
+
+    color: #d1d1d1;
+
+    font-size: 14px;
+
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+
+.pricing-card li:last-child {
+    border-bottom: none;
+}
+
+
+/* =================================
+   PRICING BUTTON
+================================= */
+
+.pricing-card button {
+    width: 100%;
+
+    padding: 13px;
+
+    border-radius: 999px;
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+    background: rgba(255,255,255,0.06);
+
+    color: white;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+
+.pricing-card.popular button {
+    background: white;
+
+    color: black;
+}
+
+
+.pricing-card button:hover {
+    transform: translateY(-3px);
+
+    background: white;
+
+    color: black;
+}
+
+
+/* =================================
+   CUSTOM PROJECT
+================================= */
+
+.custom-project {
+    margin-top: 50px;
+
+    padding: 45px;
+
+    text-align: center;
+
+    border-radius: 25px;
+
+    background: rgba(255,255,255,0.035);
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(18px);
+}
+
+
+.custom-project h3 {
+    margin: 0 0 12px;
+
+    font-size: 27px;
+}
+
+
+.custom-project p {
+    max-width: 600px;
+
+    margin: 0 auto 25px;
+
+    color: #999;
+
+    line-height: 1.6;
+}
+
+
+.custom-project button {
+    padding: 12px 25px;
+
+    border: none;
+
+    border-radius: 999px;
+
+    background: white;
+
+    color: black;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: transform 0.3s ease;
+}
+
+
+.custom-project button:hover {
+    transform: translateY(-4px);
+}
+
+
+/* =========================
+   FAQ SECTION
+========================= */
+
+.faq-section {
+    max-width: 950px;
+
+    margin: 140px auto 0;
+
+    padding: 100px 0;
+
+    position: relative;
+}
+
+
+/* =========================
+   FAQ HEADER
+========================= */
+
+.faq-header {
+    text-align: center;
+
+    max-width: 700px;
+
+    margin: 0 auto 60px;
+}
+
+.faq-header > p:first-child {
+    color: #60A5FA;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 18px;
+}
+
+.faq-header h2 {
+    color: white;
+
+    font-size: 56px;
+
+    font-weight: 800;
+
+    line-height: 1.1;
+
+    margin-bottom: 22px;
+}
+
+.faq-header h2 span {
+    display: block;
+
+    color: #60A5FA;
+}
+
+.faq-header > p:last-child {
+    color: #BDBDBD;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    max-width: 620px;
+
+    margin: auto;
+}
+
+
+/* =========================
+   FAQ LIST
+========================= */
+
+.faq-list {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 16px;
+}
+
+
+/* =========================
+   FAQ ITEM
+========================= */
+
+.faq-item {
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,.045);
+
+    border: 1px solid rgba(255,255,255,.08);
+
+    backdrop-filter: blur(20px);
+
+    transition:
+        border-color .35s ease,
+        box-shadow .35s ease,
+        background .35s ease;
+}
+
+
+/* =========================
+   QUESTION
+========================= */
+
+.faq-question {
+    width: 100%;
+
+    padding: 25px 28px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 25px;
+
+    border: none;
+
+    background: transparent;
+
+    color: white;
+
+    font-family: inherit;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    text-align: left;
+
+    cursor: pointer;
+}
+
+
+/* Question hover */
+
+.faq-question:hover {
+    color: #60A5FA;
+}
+
+
+/* =========================
+   FAQ ICON
+========================= */
+
+.faq-icon {
+    width: 38px;
+
+    height: 38px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: rgba(96,165,250,.1);
+
+    border: 1px solid rgba(96,165,250,.2);
+
+    color: #60A5FA;
+
+    font-size: 24px;
+
+    font-weight: 400;
+
+    transition:
+        transform .35s ease,
+        background .35s ease,
+        color .35s ease;
+}
+
+
+/* =========================
+   ANSWER
+========================= */
+
+.faq-answer {
+    padding: 0 28px 26px;
+}
+
+.faq-answer p {
+    margin: 0;
+
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(255,255,255,.07);
+
+    color: #BDBDBD;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================
+   OPEN STATE
+========================= */
+
+.faq-item.open {
+    border-color: rgba(96,165,250,.45);
+
+    background: rgba(96,165,250,.055);
+
+    box-shadow:
+        0 10px 35px rgba(96,165,250,.08),
+        0 0 45px rgba(96,165,250,.06);
+}
+
+.faq-item.open .faq-icon {
+    background: rgba(96,165,250,.2);
+
+    color: white;
+
+    border-color: rgba(96,165,250,.5);
+
+    transform: rotate(180deg);
+}
+
+
+/* =========================
+   HOVER
+========================= */
+
+.faq-item:hover {
+    border-color: rgba(96,165,250,.35);
+}
+
+
+/* =========================
+   GLASS REFLECTION
+========================= */
+
+.faq-item::before {
+    content: "";
+
+    position: absolute;
+
+    top: -150%;
+
+    left: -45%;
+
+    width: 35%;
+
+    height: 350%;
+
+    background: rgba(255,255,255,.1);
+
+    transform: rotate(25deg);
+
+    transition: .8s;
+
+    pointer-events: none;
+}
+
+
+/* Optional reflection */
+
+/*
+.faq-item:hover::before {
+    left: 140%;
+}
+*/
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+    .faq-section {
+        margin-top: 100px;
+
+        padding: 80px 30px;
+    }
+
+    .faq-header h2 {
+        font-size: 46px;
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .faq-section {
+        margin-top: 70px;
+
+        padding: 70px 18px;
+    }
+
+
+    /* Header */
+
+    .faq-header {
+        margin-bottom: 40px;
+    }
+
+    .faq-header > p:first-child {
+        font-size: 12px;
+
+        letter-spacing: 3px;
+    }
+
+    .faq-header h2 {
+        font-size: clamp(36px, 10vw, 48px);
+
+        line-height: 1.1;
+    }
+
+    .faq-header > p:last-child {
+        font-size: 16px;
+
+        line-height: 1.6;
+    }
+
+
+    /* Items */
+
+    .faq-list {
+        gap: 12px;
+    }
+
+    .faq-item {
+        border-radius: 18px;
+    }
+
+
+    /* Question */
+
+    .faq-question {
+        padding: 20px;
+
+        font-size: 16px;
+
+        gap: 15px;
+
+        line-height: 1.5;
+    }
+
+
+    /* Icon */
+
+    .faq-icon {
+        width: 34px;
+
+        height: 34px;
+
+        font-size: 21px;
+    }
+
+
+    /* Answer */
+
+    .faq-answer {
+        padding: 0 20px 20px;
+    }
+
+    .faq-answer p {
+        padding-top: 17px;
+
+        font-size: 15px;
+
+        line-height: 1.7;
+    }
+
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 1000px) {
+
+    .services-page {
+        padding: 130px 40px 80px;
+    }
+
+    .services-page-header h1 {
+        font-size: 52px;
+    }
+
+    .services-page-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .services-page {
+        padding: 120px 18px 60px;
+    }
+
+    .services-page-header h1 {
+        font-size: 38px;
+    }
+
+    .services-page-subtitle {
+        font-size: 16px;
+    }
+
+    .services-mode {
+        width: 100%;
+    }
+
+    .services-mode button {
+        flex: 1;
+
+        padding: 12px 8px;
+
+        font-size: 12px;
+    }
+
+    .services-page-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .services-work-header h2 {
+        font-size: 30px;
+    }
+
+    .pricing-section {
+        margin-top: 100px;
+    }
+
+    .pricing-header h2 {
+        font-size: 36px;
+    }
+
+    .pricing-card {
+        padding: 30px 22px;
+    }
+
+    .custom-project {
+        padding: 30px 20px;
+    }
+
+}

@@ -1,0 +1,303 @@
+/* ================================
+   DAILY QUOTE
+================================ */
+
+.daily-quote {
+    width: 90%;
+    max-width: 1100px;
+
+    margin: 120px auto;
+
+    padding: 70px 80px;
+
+    position: relative;
+
+    border-radius: 35px;
+
+    background:
+        radial-gradient(
+            circle at 50% 0%,
+            rgba(96, 165, 250, 0.12),
+            transparent 55%
+        ),
+        rgba(255, 255, 255, 0.035);
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    overflow: hidden;
+
+    box-shadow:
+        0 20px 80px rgba(0, 0, 0, 0.35);
+}
+
+
+/* ================================
+   SMALL HEADER
+================================ */
+
+.daily-quote-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.daily-quote-header p {
+    margin: 0;
+
+    font-size: 13px;
+
+    letter-spacing: 4px;
+
+    color: #9ca3af;
+
+    font-weight: 600;
+}
+
+
+/* ================================
+   QUOTE
+================================ */
+
+.daily-quote-content {
+    position: relative;
+
+    max-width: 850px;
+
+    margin: auto;
+
+    text-align: center;
+}
+
+
+/* quotation marks */
+
+.quote-mark {
+    position: absolute;
+
+    font-size: 100px;
+
+    line-height: 1;
+
+    color: rgba(255, 255, 255, 0.08);
+
+    font-family: Georgia, serif;
+
+    pointer-events: none;
+}
+
+.quote-mark:first-child {
+    top: -45px;
+    left: -20px;
+}
+
+.quote-end {
+    right: -20px;
+    bottom: -65px;
+}
+
+
+/* actual quote */
+
+.daily-quote-content h2 {
+    position: relative;
+
+    margin: 0;
+
+    padding: 0 35px;
+
+    color: white;
+
+    font-size: clamp(28px, 4vw, 48px);
+
+    font-weight: 600;
+
+    line-height: 1.25;
+
+    letter-spacing: -1px;
+}
+
+
+/* ================================
+   FOOTER
+================================ */
+
+.daily-quote-footer {
+    margin-top: 45px;
+
+    padding-top: 22px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+.daily-quote-footer span {
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    color: #888;
+
+    font-weight: 500;
+}
+
+
+/* ================================
+   SUBTLE GLOW
+================================ */
+
+.daily-quote::before {
+    content: "";
+
+    position: absolute;
+
+    width: 220px;
+    height: 220px;
+
+    top: -120px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    background: rgba(96, 165, 250, 0.12);
+
+    filter: blur(80px);
+
+    pointer-events: none;
+}
+
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 768px) {
+
+    .daily-quote {
+
+        width: calc(100% - 30px);
+
+        margin: 80px auto;
+
+        padding: 55px 25px;
+
+        border-radius: 28px;
+    }
+
+
+    .daily-quote-header {
+        margin-bottom: 30px;
+    }
+
+
+    .daily-quote-header p {
+        font-size: 11px;
+
+        letter-spacing: 3px;
+    }
+
+
+    .daily-quote-content h2 {
+
+        padding: 0 15px;
+
+        font-size: clamp(25px, 7vw, 36px);
+
+        line-height: 1.3;
+    }
+
+
+    .quote-mark {
+        font-size: 70px;
+    }
+
+
+    .quote-mark:first-child {
+        top: -35px;
+        left: -5px;
+    }
+
+
+    .quote-end {
+        right: -5px;
+        bottom: -50px;
+    }
+
+
+    .daily-quote-footer {
+
+        margin-top: 35px;
+
+        padding-top: 18px;
+    }
+
+
+    .daily-quote-footer span {
+        font-size: 10px;
+
+        letter-spacing: 1.5px;
+    }
+}
+
+
+/* ================================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 480px) {
+
+    .daily-quote {
+
+        width: calc(100% - 20px);
+
+        margin: 60px auto;
+
+        padding: 45px 18px;
+
+        border-radius: 24px;
+    }
+
+
+    .daily-quote-content h2 {
+
+        padding: 0 8px;
+
+        font-size: 24px;
+
+        line-height: 1.35;
+    }
+
+
+    .quote-mark {
+
+        font-size: 55px;
+    }
+
+
+    .quote-mark:first-child {
+        top: -28px;
+        left: -2px;
+    }
+
+
+    .quote-end {
+        right: -2px;
+        bottom: -38px;
+    }
+
+
+    .daily-quote-footer {
+
+        flex-direction: column;
+
+        gap: 10px;
+
+        text-align: center;
+    }
+}
